@@ -1,0 +1,4 @@
+uv init: Este comando es para iniciar un ambiente virtual en el proyecto
+uv venv: Incializa un ambiente virtual llamado venv
+.venv\Scripts\activate: Con esto se activa el ambiente virtual
+uv pip install -r requirements.txt: Este comando permite instalar las extenciones de mi proyecto
