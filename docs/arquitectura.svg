@@ -1,0 +1,105 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa"/>
+  
+  <!-- Title -->
+  <text x="400" y="30" font-size="24" font-weight="bold" text-anchor="middle" fill="#2c3e50">
+    Arquitectura MLOps - Cookie Cutter
+  </text>
+  
+  <!-- Cookie Cutter Structure -->
+  <rect x="50" y="60" width="700" height="520" fill="#e8f4f8" stroke="#3498db" stroke-width="3" rx="10"/>
+  <text x="400" y="90" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c3e50">
+    Proyecto Cookie Cutter
+  </text>
+  
+  <!-- Data folder -->
+  <rect x="80" y="110" width="150" height="100" fill="#3498db" stroke="#2980b9" stroke-width="2" rx="5"/>
+  <text x="155" y="140" font-size="14" font-weight="bold" text-anchor="middle" fill="white">📁 data/</text>
+  <text x="155" y="165" font-size="11" text-anchor="middle" fill="white">raw/</text>
+  <text x="155" y="182" font-size="11" text-anchor="middle" fill="white">processed/</text>
+  <text x="155" y="199" font-size="11" text-anchor="middle" fill="white">external/</text>
+  
+  <!-- Notebooks folder -->
+  <rect x="250" y="110" width="150" height="100" fill="#9b59b6" stroke="#8e44ad" stroke-width="2" rx="5"/>
+  <text x="325" y="140" font-size="14" font-weight="bold" text-anchor="middle" fill="white">📓 notebooks/</text>
+  <text x="325" y="165" font-size="11" text-anchor="middle" fill="white">exploratory/</text>
+  <text x="325" y="182" font-size="11" text-anchor="middle" fill="white">analysis/</text>
+  
+  <!-- Models folder -->
+  <rect x="420" y="110" width="150" height="100" fill="#e74c3c" stroke="#c0392b" stroke-width="2" rx="5"/>
+  <text x="495" y="140" font-size="14" font-weight="bold" text-anchor="middle" fill="white">🤖 models/</text>
+  <text x="495" y="165" font-size="11" text-anchor="middle" fill="white">trained/</text>
+  <text x="495" y="182" font-size="11" text-anchor="middle" fill="white">pickles/</text>
+  
+  <!-- Reports folder -->
+  <rect x="590" y="110" width="150" height="100" fill="#f39c12" stroke="#e67e22" stroke-width="2" rx="5"/>
+  <text x="665" y="140" font-size="14" font-weight="bold" text-anchor="middle" fill="white">📊 reports/</text>
+  <text x="665" y="165" font-size="11" text-anchor="middle" fill="white">figures/</text>
+  <text x="665" y="182" font-size="11" text-anchor="middle" fill="white">metrics/</text>
+  
+  <!-- SRC folder (main) -->
+  <rect x="80" y="240" width="320" height="180" fill="#27ae60" stroke="#229954" stroke-width="2" rx="5"/>
+  <text x="240" y="270" font-size="14" font-weight="bold" text-anchor="middle" fill="white">💻 src/</text>
+  <text x="240" y="295" font-size="12" text-anchor="middle" fill="white">data/</text>
+  <text x="240" y="315" font-size="11" text-anchor="middle" fill="white">make_dataset.py</text>
+  <text x="240" y="340" font-size="12" text-anchor="middle" fill="white">features/</text>
+  <text x="240" y="360" font-size="11" text-anchor="middle" fill="white">build_features.py</text>
+  <text x="240" y="385" font-size="12" text-anchor="middle" fill="white">models/</text>
+  <text x="240" y="405" font-size="11" text-anchor="middle" fill="white">train_model.py, predict_model.py</text>
+  
+  <!-- Tests folder -->
+  <rect x="420" y="240" width="150" height="80" fill="#16a085" stroke="#138d75" stroke-width="2" rx="5"/>
+  <text x="495" y="270" font-size="14" font-weight="bold" text-anchor="middle" fill="white">🧪 tests/</text>
+  <text x="495" y="295" font-size="11" text-anchor="middle" fill="white">unit tests</text>
+  <text x="495" y="310" font-size="11" text-anchor="middle" fill="white">integration tests</text>
+  
+  <!-- Docs folder -->
+  <rect x="590" y="240" width="150" height="80" fill="#34495e" stroke="#2c3e50" stroke-width="2" rx="5"/>
+  <text x="665" y="270" font-size="14" font-weight="bold" text-anchor="middle" fill="white">📄 docs/</text>
+  <text x="665" y="295" font-size="11" text-anchor="middle" fill="white">documentation</text>
+  <text x="665" y="310" font-size="11" text-anchor="middle" fill="white">references</text>
+  
+  <!-- Config files -->
+  <rect x="420" y="340" width="320" height="80" fill="#95a5a6" stroke="#7f8c8d" stroke-width="2" rx="5"/>
+  <text x="580" y="370" font-size="14" font-weight="bold" text-anchor="middle" fill="#2c3e50">⚙️ Configuración</text>
+  <text x="580" y="390" font-size="11" text-anchor="middle" fill="#2c3e50">requirements.txt</text>
+  <text x="580" y="405" font-size="11" text-anchor="middle" fill="#2c3e50">setup.py, Makefile, .env</text>
+  
+  <!-- Pipeline flow -->
+  <rect x="80" y="450" width="660" height="110" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2" rx="5"/>
+  <text x="410" y="475" font-size="14" font-weight="bold" text-anchor="middle" fill="#2c3e50">
+    🔄 Pipeline MLOps
+  </text>
+  
+  <!-- Pipeline steps -->
+  <rect x="100" y="490" width="100" height="50" fill="#3498db" stroke="#2980b9" stroke-width="2" rx="3"/>
+  <text x="150" y="520" font-size="11" text-anchor="middle" fill="white">Ingest Data</text>
+  
+  <path d="M 200 515 L 230 515" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <rect x="230" y="490" width="100" height="50" fill="#9b59b6" stroke="#8e44ad" stroke-width="2" rx="3"/>
+  <text x="280" y="520" font-size="11" text-anchor="middle" fill="white">Process</text>
+  
+  <path d="M 330 515 L 360 515" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <rect x="360" y="490" width="100" height="50" fill="#e74c3c" stroke="#c0392b" stroke-width="2" rx="3"/>
+  <text x="410" y="520" font-size="11" text-anchor="middle" fill="white">Train Model</text>
+  
+  <path d="M 460 515 L 490 515" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <rect x="490" y="490" width="100" height="50" fill="#f39c12" stroke="#e67e22" stroke-width="2" rx="3"/>
+  <text x="540" y="520" font-size="11" text-anchor="middle" fill="white">Evaluate</text>
+  
+  <path d="M 590 515 L 620 515" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <rect x="620" y="490" width="100" height="50" fill="#27ae60" stroke="#229954" stroke-width="2" rx="3"/>
+  <text x="670" y="520" font-size="11" text-anchor="middle" fill="white">Deploy</text>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#2c3e50"/>
+    </marker>
+  </defs>
+</svg>
